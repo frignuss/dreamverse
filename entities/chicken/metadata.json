@@ -1,0 +1,38 @@
+{
+    "id": "chicken",
+    "name": "Tavuk",
+    "category": "creature",
+    "description": "Evcil kümes hayvanı. Yumurtlar.",
+    "behavior": {
+        "type": "domestic",
+        "speed": 0.6,
+        "fleeFrom": [
+            "wolf",
+            "lion",
+            "snake"
+        ],
+        "diet": "omnivore"
+    },
+    "visuals": {
+        "primaryColor": "#FFFFFF",
+        "secondaryColor": "#FF0000",
+        "size": "small",
+        "shape": "bird"
+    },
+    "stats": {
+        "health": 15,
+        "speed": 0.6,
+        "strength": 1,
+        "intelligence": 2,
+        "lifespan": 50,
+        "matureAge": 5,
+        "reproductionRate": 2.5,
+        "predators": [
+            "wolf",
+            "lion",
+            "snake",
+            "bear"
+        ],
+        "prey": []
+    }
+}

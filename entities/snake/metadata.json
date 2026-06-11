@@ -1,0 +1,33 @@
+{
+    "id": "snake",
+    "name": "Yılan",
+    "category": "creature",
+    "description": "Sessiz avcı. Sürünerek hareket eder.",
+    "behavior": {
+        "type": "predator",
+        "speed": 0.7,
+        "aggressive": false,
+        "diet": "carnivore"
+    },
+    "visuals": {
+        "primaryColor": "#228B22",
+        "secondaryColor": "#006400",
+        "size": "small",
+        "shape": "serpent"
+    },
+    "stats": {
+        "health": 25,
+        "speed": 0.7,
+        "strength": 3,
+        "intelligence": 2,
+        "lifespan": 100,
+        "matureAge": 10,
+        "venomous": true,
+        "predators": [
+            "bird"
+        ],
+        "prey": [
+            "rabbit"
+        ]
+    }
+}

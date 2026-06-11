@@ -1,0 +1,21 @@
+{
+    "id": "fish",
+    "name": "Bal\u0131k",
+    "category": "creature",
+    "subcategory": null,
+    "description": "Zarars\u0131z bir bal\u0131k s\u00fcr\u00fcs\u00fc",
+    "visuals": {
+        "size": "small",
+        "shape": "fish",
+        "primaryColor": "#ADD8E6",
+        "animationType": "swim"
+    },
+    "audio": [],
+    "behavior": {
+        "type": "wander",
+        "speed": 0.3
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-10T18:00:09+01:00",
+    "usageCount": 10
+}

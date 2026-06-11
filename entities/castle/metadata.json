@@ -1,0 +1,27 @@
+{
+    "id": "castle",
+    "name": "Kale",
+    "category": "structure",
+    "description": "Askeri yapı. Savunma sağlar.",
+    "behavior": {
+        "type": "stationary",
+        "defensive": true,
+        "garrisonCapacity": 10
+    },
+    "visuals": {
+        "primaryColor": "#696969",
+        "secondaryColor": "#505050",
+        "size": "huge",
+        "shape": "building"
+    },
+    "stats": {
+        "health": 500,
+        "defense": 50,
+        "attackRange": 30,
+        "buildCost": {
+            "wood": 100,
+            "stone": 200,
+            "gold": 50
+        }
+    }
+}

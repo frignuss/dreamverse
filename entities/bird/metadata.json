@@ -1,0 +1,18 @@
+{
+    "id": "bird",
+    "name": "Ku\u015f",
+    "category": "creature",
+    "subcategory": null,
+    "description": "U\u00e7an bir ku\u015f",
+    "visuals": {
+        "size": "small"
+    },
+    "audio": [],
+    "behavior": {
+        "type": "wander",
+        "speed": 2
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-10T22:35:22+01:00",
+    "usageCount": 2
+}

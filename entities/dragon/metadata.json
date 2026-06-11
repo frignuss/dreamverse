@@ -1,0 +1,24 @@
+{
+    "id": "dragon",
+    "name": "Ejderha",
+    "category": "creature",
+    "subcategory": null,
+    "description": "Ate\u015f p\u00fcsk\u00fcrten g\u00fc\u00e7l\u00fc bir ejderha",
+    "visuals": {
+        "size": "huge",
+        "hasAnimation": true,
+        "animationType": "fly",
+        "particles": [
+            "fire"
+        ]
+    },
+    "audio": [],
+    "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "attack": "fire"
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-10T22:03:41+01:00",
+    "usageCount": 1
+}

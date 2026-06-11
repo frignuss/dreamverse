@@ -1,0 +1,29 @@
+{
+    "id": "mine",
+    "name": "Maden",
+    "category": "structure",
+    "description": "Maden ocağı. Taş ve altın üretir.",
+    "behavior": {
+        "type": "stationary",
+        "productionType": "stone",
+        "productionRate": 3,
+        "secondaryProduction": {
+            "type": "gold",
+            "rate": 0.5
+        }
+    },
+    "visuals": {
+        "primaryColor": "#696969",
+        "secondaryColor": "#6B4423",
+        "size": "medium",
+        "shape": "building"
+    },
+    "stats": {
+        "health": 150,
+        "defense": 15,
+        "buildCost": {
+            "wood": 40,
+            "stone": 20
+        }
+    }
+}

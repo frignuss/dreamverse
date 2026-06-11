@@ -1,0 +1,22 @@
+{
+    "id": "chameleon",
+    "name": "Bukalemun",
+    "category": "creature",
+    "subcategory": null,
+    "description": "Renk de\u011fi\u015ftirebilen bir s\u00fcr\u00fcngen",
+    "visuals": {
+        "shape": "blob",
+        "primaryColor": "#808000",
+        "size": "small",
+        "hasAnimation": true,
+        "animationType": "idle"
+    },
+    "audio": [],
+    "behavior": {
+        "type": "wander",
+        "speed": 0.7
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-16T20:02:31+01:00",
+    "usageCount": 3
+}

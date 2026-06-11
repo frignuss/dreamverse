@@ -1,0 +1,37 @@
+{
+    "id": "sheep",
+    "name": "Koyun",
+    "category": "creature",
+    "description": "Y\u00fcnl\u00fc evcil hayvan. Bar\u0131\u015f\u00e7\u0131l ve s\u00fcr\u00fc halinde ya\u015far.",
+    "behavior": {
+        "type": "herd",
+        "speed": 0.8,
+        "fleeFrom": [
+            "wolf",
+            "lion",
+            "bear"
+        ],
+        "diet": "herbivore"
+    },
+    "visuals": {
+        "primaryColor": "#FFFFFF",
+        "secondaryColor": "#333333",
+        "size": "medium",
+        "shape": "quadruped"
+    },
+    "stats": {
+        "health": 40,
+        "speed": 0.8,
+        "strength": 2,
+        "intelligence": 3,
+        "lifespan": 120,
+        "matureAge": 10,
+        "predators": [
+            "wolf",
+            "lion",
+            "bear"
+        ],
+        "prey": []
+    },
+    "usageCount": 2
+}

@@ -1,0 +1,41 @@
+{
+    "id": "rabbit",
+    "name": "Tavşan",
+    "category": "creature",
+    "description": "Hızlı ve ürkek. Çabuk ürer.",
+    "behavior": {
+        "type": "prey",
+        "speed": 1.5,
+        "fleeFrom": [
+            "wolf",
+            "lion",
+            "bear",
+            "snake",
+            "bird"
+        ],
+        "diet": "herbivore"
+    },
+    "visuals": {
+        "primaryColor": "#FFFFFF",
+        "secondaryColor": "#F5F5F5",
+        "size": "small",
+        "shape": "small_mammal"
+    },
+    "stats": {
+        "health": 20,
+        "speed": 1.5,
+        "strength": 1,
+        "intelligence": 3,
+        "lifespan": 60,
+        "matureAge": 5,
+        "reproductionRate": 2.0,
+        "predators": [
+            "wolf",
+            "lion",
+            "bear",
+            "snake",
+            "bird"
+        ],
+        "prey": []
+    }
+}

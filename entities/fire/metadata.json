@@ -1,0 +1,26 @@
+{
+    "id": "fire",
+    "name": "Ate\u015f",
+    "category": "effect",
+    "subcategory": null,
+    "description": "Yanan bir ate\u015f",
+    "visuals": {
+        "size": "medium",
+        "glow": true,
+        "glowColor": "#FFA500",
+        "particles": [
+            "fire",
+            "smoke"
+        ],
+        "animationType": "flicker"
+    },
+    "audio": [],
+    "behavior": {
+        "type": "spread",
+        "speed": 0.2,
+        "lifetime": 60000
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-10T22:05:04+01:00",
+    "usageCount": 1
+}

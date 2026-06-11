@@ -1,0 +1,36 @@
+{
+    "id": "deer",
+    "name": "Geyik",
+    "category": "creature",
+    "description": "Zarif orman sakini. Hızlı ve temkinli.",
+    "behavior": {
+        "type": "prey",
+        "speed": 1.4,
+        "fleeFrom": [
+            "wolf",
+            "lion",
+            "bear"
+        ],
+        "diet": "herbivore"
+    },
+    "visuals": {
+        "primaryColor": "#A0522D",
+        "secondaryColor": "#8B4513",
+        "size": "medium",
+        "shape": "quadruped"
+    },
+    "stats": {
+        "health": 50,
+        "speed": 1.4,
+        "strength": 4,
+        "intelligence": 4,
+        "lifespan": 150,
+        "matureAge": 15,
+        "predators": [
+            "wolf",
+            "lion",
+            "bear"
+        ],
+        "prey": []
+    }
+}

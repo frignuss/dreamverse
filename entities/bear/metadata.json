@@ -1,0 +1,33 @@
+{
+    "id": "bear",
+    "name": "Ayı",
+    "category": "creature",
+    "description": "Güçlü bir yırtıcı. Orman ve dağlarda yaşar.",
+    "behavior": {
+        "type": "predator",
+        "speed": 1.2,
+        "aggressive": true,
+        "diet": "omnivore"
+    },
+    "visuals": {
+        "primaryColor": "#8B4513",
+        "secondaryColor": "#5D3A1A",
+        "size": "large",
+        "shape": "quadruped"
+    },
+    "stats": {
+        "health": 100,
+        "speed": 1.2,
+        "strength": 12,
+        "intelligence": 5,
+        "lifespan": 200,
+        "matureAge": 25,
+        "predators": [],
+        "prey": [
+            "sheep",
+            "fish",
+            "rabbit",
+            "deer"
+        ]
+    }
+}

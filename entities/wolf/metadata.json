@@ -1,0 +1,37 @@
+{
+    "id": "wolf",
+    "name": "Kurt",
+    "category": "creature",
+    "description": "Sürü avcısı. Zeki ve işbirlikçi.",
+    "behavior": {
+        "type": "pack_hunter",
+        "speed": 1.3,
+        "aggressive": true,
+        "packSize": 5,
+        "diet": "carnivore"
+    },
+    "visuals": {
+        "primaryColor": "#808080",
+        "secondaryColor": "#505050",
+        "size": "medium",
+        "shape": "quadruped"
+    },
+    "stats": {
+        "health": 60,
+        "speed": 1.3,
+        "strength": 8,
+        "intelligence": 6,
+        "lifespan": 120,
+        "matureAge": 15,
+        "predators": [
+            "bear",
+            "lion"
+        ],
+        "prey": [
+            "sheep",
+            "rabbit",
+            "deer",
+            "cow"
+        ]
+    }
+}

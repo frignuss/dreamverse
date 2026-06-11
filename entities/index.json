@@ -1,0 +1,137 @@
+{
+    "monkey": {
+        "name": "Maymun",
+        "category": "creature",
+        "createdAt": "2025-12-10T16:39:50+01:00"
+    },
+    "human": {
+        "name": "\u0130nsan",
+        "category": "creature",
+        "createdAt": "2025-12-10T16:45:52+01:00"
+    },
+    "lion": {
+        "name": "Aslan",
+        "category": "creature",
+        "createdAt": "2025-12-10T17:06:22+01:00"
+    },
+    "cow": {
+        "name": "\u0130nek",
+        "category": "creature",
+        "createdAt": "2025-12-10T17:37:52+01:00"
+    },
+    "fish": {
+        "name": "Bal\u0131k",
+        "category": "creature",
+        "createdAt": "2025-12-10T18:00:09+01:00"
+    },
+    "dragon": {
+        "name": "Ejderha",
+        "category": "creature",
+        "createdAt": "2025-12-10T22:03:41+01:00"
+    },
+    "fire": {
+        "name": "Ate\u015f",
+        "category": "effect",
+        "createdAt": "2025-12-10T22:05:04+01:00"
+    },
+    "unicorn": {
+        "name": "Unicorn",
+        "category": "creature",
+        "createdAt": "2025-12-10T22:06:26+01:00"
+    },
+    "bird": {
+        "name": "Ku\u015f",
+        "category": "creature",
+        "createdAt": "2025-12-10T22:35:22+01:00"
+    },
+    "sheep": {
+        "name": "Koyun",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "bear": {
+        "name": "Ay\u0131",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "elephant": {
+        "name": "Fil",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "rabbit": {
+        "name": "Tav\u015fan",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "snake": {
+        "name": "Y\u0131lan",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "deer": {
+        "name": "Geyik",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "wolf": {
+        "name": "Kurt",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "chicken": {
+        "name": "Tavuk",
+        "category": "creature",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "temple": {
+        "name": "Tap\u0131nak",
+        "category": "structure",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "market": {
+        "name": "Pazar",
+        "category": "structure",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "mine": {
+        "name": "Maden",
+        "category": "structure",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "castle": {
+        "name": "Kale",
+        "category": "structure",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "windmill": {
+        "name": "Yel De\u011firmeni",
+        "category": "structure",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "meteor": {
+        "name": "Meteor",
+        "category": "event",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "tornado": {
+        "name": "Kas\u0131rga",
+        "category": "event",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "volcano": {
+        "name": "Volkan",
+        "category": "event",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "lightning": {
+        "name": "Y\u0131ld\u0131r\u0131m",
+        "category": "event",
+        "createdAt": "2025-12-14T21:30:00+03:00"
+    },
+    "chameleon": {
+        "name": "Bukalemun",
+        "category": "creature",
+        "createdAt": "2025-12-16T20:02:31+01:00"
+    }
+}

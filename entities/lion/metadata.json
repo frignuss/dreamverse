@@ -1,0 +1,22 @@
+{
+    "id": "lion",
+    "name": "Aslan",
+    "category": "creature",
+    "subcategory": null,
+    "description": "Savunalar\u0131n kral\u0131",
+    "visuals": {
+        "shape": "quadruped",
+        "primaryColor": "#F0AD4E",
+        "size": "large",
+        "hasAnimation": true,
+        "animationType": "walk"
+    },
+    "audio": [],
+    "behavior": {
+        "type": "wander",
+        "speed": 1.2
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-10T17:06:22+01:00",
+    "usageCount": 2
+}

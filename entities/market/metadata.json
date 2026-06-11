@@ -1,0 +1,25 @@
+{
+    "id": "market",
+    "name": "Pazar",
+    "category": "structure",
+    "description": "Ticaret merkezi. Altın üretir.",
+    "behavior": {
+        "type": "stationary",
+        "productionType": "gold",
+        "productionRate": 2
+    },
+    "visuals": {
+        "primaryColor": "#C41E3A",
+        "secondaryColor": "#6B4423",
+        "size": "medium",
+        "shape": "building"
+    },
+    "stats": {
+        "health": 100,
+        "defense": 10,
+        "buildCost": {
+            "wood": 30,
+            "stone": 20
+        }
+    }
+}

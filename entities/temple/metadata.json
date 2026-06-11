@@ -1,0 +1,26 @@
+{
+    "id": "temple",
+    "name": "Tapınak",
+    "category": "structure",
+    "description": "Dini yapı. Kabilenin moralini artırır.",
+    "behavior": {
+        "type": "stationary",
+        "productionType": "morale",
+        "productionRate": 1
+    },
+    "visuals": {
+        "primaryColor": "#FFD700",
+        "secondaryColor": "#696969",
+        "size": "large",
+        "shape": "building"
+    },
+    "stats": {
+        "health": 200,
+        "defense": 20,
+        "buildCost": {
+            "wood": 50,
+            "stone": 100,
+            "gold": 20
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "id": "unicorn",
+    "name": "Unicorn",
+    "category": "creature",
+    "subcategory": null,
+    "description": "Efsanevi tek boynuzlu at",
+    "visuals": {
+        "shape": "quadruped",
+        "primaryColor": "#FFFFFF",
+        "secondaryColor": "#FFB6C1",
+        "size": "large",
+        "hasAnimation": true,
+        "animationType": "walk",
+        "particles": [
+            "sparkle"
+        ],
+        "glow": true,
+        "glowColor": "#FFFFFF"
+    },
+    "audio": [],
+    "behavior": {
+        "type": "wander",
+        "speed": 1.2
+    },
+    "spawnable": true,
+    "createdAt": "2025-12-10T22:06:26+01:00",
+    "usageCount": 1
+}

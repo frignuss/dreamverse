@@ -1,0 +1,25 @@
+{
+    "id": "windmill",
+    "name": "Yel Değirmeni",
+    "category": "structure",
+    "description": "Tahıl öğütür. Yiyecek üretimini artırır.",
+    "behavior": {
+        "type": "stationary",
+        "productionType": "food",
+        "productionRate": 5
+    },
+    "visuals": {
+        "primaryColor": "#6B4423",
+        "secondaryColor": "#696969",
+        "size": "large",
+        "shape": "building"
+    },
+    "stats": {
+        "health": 80,
+        "defense": 5,
+        "buildCost": {
+            "wood": 60,
+            "stone": 10
+        }
+    }
+}
